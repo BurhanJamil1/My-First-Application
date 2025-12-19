@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="1e19b59b83397210c360fe55eeaad3be" sys_domain="global" table="x_1887931_my_table_my_table" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-19 04:00:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>5219b59b83397210c360fe55eeaad3c3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1887931_my_table_my_table" name="x_1887931_my_table_my_table" sys_domain="global" view="5bd975bd0fa03200cd674f8ce1050e7f">1e19b59b83397210c360fe55eeaad3be</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1887931_my_table_my_table" sys_domain="global" view="5bd975bd0fa03200cd674f8ce1050e7f">1e19b59b83397210c360fe55eeaad3bc</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-19 04:00:22</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-19 04:00:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1e19b59b83397210c360fe55eeaad3c3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1887931_my_table_my_table" name="x_1887931_my_table_my_table" sys_domain="global" view="5bd975bd0fa03200cd674f8ce1050e7f">1e19b59b83397210c360fe55eeaad3be</sys_ui_form>
+            <sys_ui_section caption="Details" display_value="Details" name="x_1887931_my_table_my_table" sys_domain="global" view="5bd975bd0fa03200cd674f8ce1050e7f">1e19b59b83397210c360fe55eeaad3bd</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-19 04:00:22</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-19 04:02:16</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>9e89fd9b83397210c360fe55eeaad354</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1887931_my_table_my_table" name="x_1887931_my_table_my_table" sys_domain="global" view="5bd975bd0fa03200cd674f8ce1050e7f">1e19b59b83397210c360fe55eeaad3be</sys_ui_form>
+            <sys_ui_section caption="Log" display_value="Log" name="x_1887931_my_table_my_table" sys_domain="global" view="5bd975bd0fa03200cd674f8ce1050e7f">1289fd9b83397210c360fe55eeaad352</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-19 04:02:16</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1887931_my_table_my_table</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2025-12-19 04:00:22</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>1e19b59b83397210c360fe55eeaad3be</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1887931_my_table_my_table</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="My Table" source="x_1887931_my_table">9c166d5383f57210c360fe55eeaad342</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="My Table">9c166d5383f57210c360fe55eeaad342</sys_scope>
+            <sys_update_name>sys_ui_form_sections_1e19b59b83397210c360fe55eeaad3be</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2025-12-19 04:00:22</sys_updated_on>
+            <sys_user/>
+            <view display_value="User" name="User">5bd975bd0fa03200cd674f8ce1050e7f</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

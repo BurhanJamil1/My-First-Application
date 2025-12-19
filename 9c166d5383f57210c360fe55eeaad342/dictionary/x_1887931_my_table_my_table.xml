@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="3d96a5d383f57210c360fe55eeaad3d1" extends="task" label="My Table" max_length="40" name="x_1887931_my_table_my_table" type="collection">
+        <element choice="3" label="What needed" max_length="40" name="what_needed" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Facilities 2" sequence="200" value="facilities 2"/>
+                <element inactive_on_update="false" label="Human Resource 1" sequence="300" value="hr1"/>
+                <element inactive_on_update="false" label="Facilities 1" sequence="100" value="facilities1"/>
+                <element inactive_on_update="false" label="Human Resource 2" sequence="400" value="hr2"/>
+            </choice>
+        </element>
+        <element label="When needed" max_length="40" name="when_needed" type="glide_date_time"/>
+        <element choice="3" label="Request type" max_length="40" name="request_type" type="string">
+            <choice>
+                <element inactive_on_update="false" label="Facilities" sequence="100" value="facilities"/>
+                <element inactive_on_update="false" label="Human Resource" sequence="200" value="hr"/>
+            </choice>
+        </element>
+        <element label="Requested for" max_length="32" name="requested_for" reference="sys_user" type="reference"/>
+    </element>
+</database>
